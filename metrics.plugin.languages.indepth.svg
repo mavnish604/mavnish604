@@ -16,16 +16,16 @@
             </section>
             <section class="column">
                 <h3 class="field">Most used languages</h3>
-                <small>estimation from 945mb of code in 1218 edited files across 197 commits</small>
+                <small>estimation from 945mb of code in 1282 edited files across 210 commits</small>
                 <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="460" height="8">
                     <mask id="languages-bar">
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="455.4791886058659" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="455.4791886058659" y="0" width="4.227558014420879" height="8" fill="#DA5B0B"/>
-                    <rect mask="url(#languages-bar)" x="459.70674662028676" y="0" width="0.23912661705724977" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="459.945873237344" y="0" width="0.05412676265599436" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="455.39984683242983" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="455.39984683242983" y="0" width="4.226459618219712" height="8" fill="#DA5B0B"/>
+                    <rect mask="url(#languages-bar)" x="459.62630645064957" y="0" width="0.3036026300329651" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="459.9299090806825" y="0" width="0.07009091931750426" height="8" fill="#3178c6"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -49,8 +49,8 @@
                                 TSX
                             </div>
                             <small>
-                                <div>4.90k lines</div>
-                                <div>217 kB</div>
+                                <div>5.96k lines</div>
+                                <div>276 kB</div>
                             </small>
                         </div>
                     </section>
@@ -70,13 +70,13 @@
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#f1e05a" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#3178c6" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                JavaScript
+                                TypeScript
                             </div>
                             <small>
-                                <div>1.20k lines</div>
-                                <div>49.3 kB</div>
+                                <div>1.98k lines</div>
+                                <div>63.9 kB</div>
                             </small>
                         </div>
                     </section>
