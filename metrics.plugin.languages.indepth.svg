@@ -16,16 +16,16 @@
             </section>
             <section class="column">
                 <h3 class="field">Most used languages</h3>
-                <small>estimation from 951mb of code in 1410 edited files across 225 commits</small>
+                <small>estimation from 951mb of code in 1417 edited files across 226 commits</small>
                 <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="460" height="8">
                     <mask id="languages-bar">
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="455.27527716106755" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="455.27527716106755" y="0" width="4.251227630776633" height="8" fill="#DA5B0B"/>
-                    <rect mask="url(#languages-bar)" x="459.52650479184416" y="0" width="0.3624721326326002" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="459.88897692447676" y="0" width="0.11102307552325001" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="455.2636896082955" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="455.2636896082955" y="0" width="4.251119429591573" height="8" fill="#DA5B0B"/>
+                    <rect mask="url(#languages-bar)" x="459.51480903788706" y="0" width="0.3741707123213113" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="459.8889797502084" y="0" width="0.11102024979162987" height="8" fill="#3178c6"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -49,8 +49,8 @@
                                 TSX
                             </div>
                             <small>
-                                <div>7.38k lines</div>
-                                <div>330 kB</div>
+                                <div>7.68k lines</div>
+                                <div>341 kB</div>
                             </small>
                         </div>
                     </section>
